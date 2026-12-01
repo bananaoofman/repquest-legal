@@ -6,7 +6,7 @@ permalink: /terms/
 
 # RepQuest terms and conditions
 
-_Last updated 24 November 2026_
+_Last updated 2 December 2026_
 
 ## About these terms
 
@@ -26,7 +26,7 @@ RepQuest is a workout log with a game attached. Its exercises, starter plans, de
 
 Check with a doctor before you start a new exercise programme, especially if you have a health condition or an injury, or are pregnant. Stop and get help if you feel pain, dizziness, faintness or shortness of breath. Exercise carries risks: you choose your exercises, weights and pace, and you are responsible for your own safety, your equipment and your surroundings. This does not limit our own responsibilities, set out in “Our liability to you”.
 
-When you track a run, walk, ride or hike, watch where you are going, mind the traffic and follow local laws. Tracking runs only while its screen is open, and distances, paces and step counts come from your phone’s sensors, so they can be incomplete or wrong. Do not use the route map to find your way.
+When you track a run, walk, ride or hike, watch where you are going, mind the traffic and follow local laws. Tracking runs from Start until you finish or discard the activity, also with your phone locked or RepQuest closed where your phone allows it, and distances, paces and step counts come from your phone’s sensors, so they can be incomplete or wrong. Do not use the route map to find your way.
 
 On a tracked walk, run or hike, the game can place finds on the map around you, and gives one for each kilometre you cover. Finds are placed by a rule from map data that can be wrong, out of date or incomplete, so one can appear somewhere you cannot or should not go, such as private land, a closed path or an unsafe place. Never go anywhere that is unsafe or where you are not allowed in order to pick one up: a find is picked up from about 25 metres away, and you never have to reach one, because the finds that come with the distance you cover count the same for everything in the game. You decide where you walk, and you are responsible for where you go and for following the rules of the place you are in. This does not limit our own responsibilities, set out in “Our liability to you”.
 
@@ -56,7 +56,7 @@ We may delete an account that has not been used for two years or more, but only 
 
 Your workouts, routines, notes and everything else you enter are yours. You give us permission to store, copy and process them only as needed to run RepQuest for you, including the cloud backup if you use it. We use them only as the Privacy Policy describes, and you can export or delete them at any time.
 
-Workout images you make, and the photos you put in them, stay yours. You choose where to share them, and the service you share them to has its own terms. Share only photos you have the right to use, and ask the people in them first. The game’s art in an image (your hero, its companion, the scenes and the RepQuest mark) is still RepQuest’s, but you may share it as part of your workout image.
+Workout images you make, and the photos you put in them, stay yours. You choose where to share them, and the service you share them to has its own terms. Share only photos you have the right to use, and ask the people in them first. The game’s art in an image (your hero, its companion, the scenes, the card your hero stands on and the RepQuest mark) is still RepQuest’s, but you may share it as part of your workout image or your hero card.
 
 If you send us ideas or suggestions, we may use them to improve RepQuest without owing you anything for them.
 
@@ -124,7 +124,7 @@ We may change the game’s balance, items and rewards in updates, for example to
 
 ## RepQuest Pro
 
-A new hero has RepQuest Pro free for its first 14 days, with no payment details and nothing to cancel. Free days come once per phone: a new hero, a new account or reinstalling RepQuest on a phone that has already had them does not start them again, and the app checks this with our server, as the Privacy Policy explains. Nothing is charged and nothing renews when the free days end. After that, logging, editing and playing need RepQuest Pro: starting or logging workouts and activities, editing routines, exercises and finished workouts, changing your hero’s looks, gear, talents and pets, and playing the game. It is a subscription billed monthly or yearly, or lifetime, a one-time purchase, and the app shows the prices in your currency before you buy. Heroes started before RepQuest Pro was introduced, on 1 November 2026, have it free until 1 November 2027.
+A new hero has RepQuest Pro free for its first 14 days, with no payment details and nothing to cancel. Free days come once per phone: a new hero, a new account or reinstalling RepQuest on a phone that has already had them does not start them again, and the app checks this with our server, as the Privacy Policy explains. Nothing is charged and nothing renews when the free days end. After that, logging, editing and playing need RepQuest Pro: starting or logging workouts and activities, editing routines, exercises and finished workouts, changing your hero’s looks, gear, talents and pets, and playing the game. It is a subscription billed monthly or yearly, or lifetime, a one-time purchase, and the app shows the prices in your currency before you buy. Heroes started before 2 December 2026, during RepQuest’s closed test, have it free until 2 December 2027.
 
 Without RepQuest Pro you can still look through, export and delete everything you have logged, finish a workout already under way and change your settings. Nothing you logged and nothing your hero earned is taken away when Pro ends, and it is all there if you subscribe again. RepQuest Pro never sells power or progress in the game: your hero grows only from the workouts you log.
 

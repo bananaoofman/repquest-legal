@@ -6,7 +6,7 @@ permalink: /privacy/
 
 # RepQuest privacy policy
 
-_Last updated 24 November 2026_
+_Last updated 1 December 2026_
 
 ## The short version
 
@@ -28,7 +28,7 @@ Your profile (hero name, units, weekly plan and, if you enter them, your body we
 
 If you choose a country or region (Settings → Profile & plan), its flag is shown beside your hero’s name. It is your choice alone: the list may offer the region your phone is set to as a suggestion, read on your phone only, and nothing is kept until you pick one yourself. The app never uses your location or your network to work out where you are for this, and you can take it off again in the same place. It is kept with your settings, and is part of the cloud backup if you have one. Other players see the flag only on a board you have joined yourself, a party’s or the leaderboards, or on your hero page if you turn it on, as the sections on those say.
 
-When you accept the terms and conditions, the app notes which version you accepted and when. The note stays on your phone, like the data above, and is not part of the cloud backup. So that the first screens are drawn quickly, it also notes how your hero looks, your training hall and the Ossuary zone you last played, outside the database, and it keeps your chosen theme there too. Erase all data forgets all of these notes; removing an account’s data from the phone forgets the notes about its hero.
+When you accept the terms and conditions, the app notes which version you accepted and when. The note stays on your phone, like the data above, and is not part of the cloud backup. So that the first screens are drawn quickly, it also notes how your hero looks, your training hall and the Ossuary zone you last played, outside the database, and it keeps your chosen theme, and whether you chose readable paragraphs, there too. Erase all data forgets all of these notes; removing an account’s data from the phone forgets the notes about its hero.
 
 On an iPhone, the phone’s own backup (to iCloud, if you turn it on, or to a computer) can include this database, the notes above and the error log below, as it does for other apps. On Android, the phone’s own backup, to your Google account or straight to a new phone, leaves all of these out: it takes only small settings that parts of the app keep for themselves, such as the reminders and rest alerts scheduled on the phone, the identifier RevenueCat knows you by with its copy of your subscription’s status, and the random identifier the app gives Expo when it checks for updates. So on Android, a guest’s history does not move to a new phone by itself; an account’s cloud backup does. A phone’s own backup belongs to your Apple or Google account, under their terms; we cannot read it.
 
@@ -38,7 +38,7 @@ Now and then, after you finish something, the app may ask the store to show its 
 
 ## Location and steps
 
-If you track a run, walk, ride or hike, the app uses your phone’s location while the tracking screen is open, to measure the distance and draw your route. It never uses your location at any other time, and never in the background. The route is kept on your phone and the app never uploads it (an iPhone’s own backup can include it, as above). It leaves your phone only in a workout image or a data export you make yourself, and it is deleted with its workout.
+If you track a run, walk, ride or hike, the app uses your phone’s location from the moment you tap Start until you finish or discard the activity, to measure the distance and draw your route. Where your phone allows it, that goes on while the phone is locked, while RepQuest is behind another app and after you close RepQuest: Android shows a notification for as long as it tracks, and an iPhone shows that an app is using its location. The app asks only for location while you use it, never for location all the time, and never uses your location outside an activity you started. While an activity is under way, its route so far is kept on your phone, so that it survives RepQuest being closed; that copy is deleted when you finish or discard the activity. The route is kept on your phone and the app never uploads it (an iPhone’s own backup can include it, as above). It leaves your phone only in a workout image or a data export you make yourself, and it is deleted with its workout.
 
 With the real map on (Settings → Workouts → Real map while tracking, on unless you turn it off), the tracking screen also shows the streets, parks and water around you. To draw them, the app downloads squares of map from OpenFreeMap, a free map service run by Hyperknot Software Kft. in Hungary, with map data from OpenStreetMap. Each download asks for one square about 2.4 km across (smaller away from the equator), so OpenFreeMap can tell from it roughly where you are, and it receives your phone’s IP address, as any download does. It is an independent service with its own privacy policy, which says it keeps no IP addresses in its access logs. The app never sends it your route, your exact position, your account or anything else about you, and keeps the squares only in its memory while it runs. With the real map off, the app downloads no map and draws your route on the game’s own map art.
 
@@ -48,7 +48,7 @@ If you turn on step counting, the app reads your steps from your phone’s motio
 
 ## Workout images and photos
 
-A workout image (its numbers, your hero, which can show its name, level, the title it wears, its companion and the flag of the country or region you chose, and, for a tracked activity, its route) or a month image (the month’s numbers, its best lifts and your hero) is made on your phone only when you ask for one, and goes only where you choose to share it. By default a route on it leaves off the start and end, which are often near home.
+A workout image (its numbers, your hero, which can show its name, level, the title it wears, its companion and the flag of the country or region you chose, and, for a tracked activity, its route) or a month image (the month’s numbers, its best lifts and your hero) is made on your phone only when you ask for one, and goes only where you choose to share it. By default a route on it leaves off the start and end, which are often near home. Your hero card is made the same way: your hero as a trading card, with its name, the title it wears, the flag of the country or region you chose, its companion and training hall, its level, Training Rank and best stage, how many workouts you have logged and achievements it has earned, the motto you chose for your hero page, and, when you share it from a leaderboard, your own place on that board. It never shows another player.
 
 To put a photo behind the image, you can choose one from your photos or take one with the camera. The app asks to use the camera only when you choose to take a photo, and sees only the photo you choose. It uses the photo on your phone to make the image and never uploads it. It keeps no copy of the photo apart from the image you share, which stays in the app’s cache until you share another one or erase your data.
 
