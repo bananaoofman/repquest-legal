@@ -6,7 +6,7 @@ permalink: /terms/
 
 # RepQuest terms and conditions
 
-_Last updated 2 December 2026_
+_Last updated 10 December 2026_
 
 ## About these terms
 
@@ -23,6 +23,8 @@ To create an account for cloud backup, you must also be old enough to agree to t
 ## Your health comes first
 
 RepQuest is a workout log with a game attached. Its exercises, starter plans, demos, form cues, rest timers and rewards are general information, not medical, fitness or nutrition advice. A starter plan is made by fixed rules from the answers you give: your goals, what you train with, your experience and, if you give them, your height and weight. No trainer or doctor wrote it for you, and it knows nothing else about your health. The game’s stats are fictional, not health measurements.
+
+RepQuest’s calorie and protein targets, its food database and how food changes your hero’s growth are estimates from fixed formulas and published data, not dietary, nutrition or medical advice. Food data can be wrong: check the label, and never rely on RepQuest for allergies or intolerances. If you are under 18, talk to a parent or doctor before changing how you eat. This does not limit our own responsibilities, set out in “Our liability to you”.
 
 Check with a doctor before you start a new exercise programme, especially if you have a health condition or an injury, or are pregnant. Stop and get help if you feel pain, dizziness, faintness or shortness of breath. Exercise carries risks: you choose your exercises, weights and pace, and you are responsible for your own safety, your equipment and your surroundings. This does not limit our own responsibilities, set out in “Our liability to you”.
 
@@ -124,7 +126,7 @@ We may change the game’s balance, items and rewards in updates, for example to
 
 ## RepQuest Pro
 
-A new hero has RepQuest Pro free for its first 14 days, with no payment details and nothing to cancel. Free days come once per phone: a new hero, a new account or reinstalling RepQuest on a phone that has already had them does not start them again, and the app checks this with our server, as the Privacy Policy explains. Nothing is charged and nothing renews when the free days end. After that, logging, editing and playing need RepQuest Pro: starting or logging workouts and activities, editing routines, exercises and finished workouts, changing your hero’s looks, gear, talents and pets, and playing the game. It is a subscription billed monthly or yearly, or lifetime, a one-time purchase, and the app shows the prices in your currency before you buy. Heroes started before 2 December 2026, during RepQuest’s closed test, have it free until 2 December 2027.
+A new hero has RepQuest Pro free for its first 14 days, with no payment details and nothing to cancel. Free days come once per phone: a new hero, a new account or reinstalling RepQuest on a phone that has already had them does not start them again, and the app checks this with our server, as the Privacy Policy explains. Nothing is charged and nothing renews when the free days end. After that, logging, editing and playing need RepQuest Pro: starting or logging workouts and activities, logging and editing food in the diary and finishing its days, editing routines, exercises and finished workouts, changing your hero’s looks, gear, talents and pets, and playing the game. It is a subscription billed monthly or yearly, or lifetime, a one-time purchase, and the app shows the prices in your currency before you buy. Heroes started before 2 December 2026, during RepQuest’s closed test, have it free for 14 more days from the day they accept version 11 of these terms, then need it like any other hero.
 
 Without RepQuest Pro you can still look through, export and delete everything you have logged, finish a workout already under way and change your settings. Nothing you logged and nothing your hero earned is taken away when Pro ends, and it is all there if you subscribe again. RepQuest Pro never sells power or progress in the game: your hero grows only from the workouts you log.
 
