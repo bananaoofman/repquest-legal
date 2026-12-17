@@ -6,7 +6,7 @@ permalink: /terms/
 
 # RepQuest terms and conditions
 
-_Last updated 10 December 2026_
+_Last updated 17 December 2026_
 
 ## About these terms
 
@@ -24,7 +24,7 @@ To create an account for cloud backup, you must also be old enough to agree to t
 
 RepQuest is a workout log with a game attached. Its exercises, starter plans, demos, form cues, rest timers and rewards are general information, not medical, fitness or nutrition advice. A starter plan is made by fixed rules from the answers you give: your goals, what you train with, your experience and, if you give them, your height and weight. No trainer or doctor wrote it for you, and it knows nothing else about your health. The game’s stats are fictional, not health measurements.
 
-RepQuest’s calorie and protein targets, its food database and how food changes your hero’s growth are estimates from fixed formulas and published data, not dietary, nutrition or medical advice. Food data can be wrong: check the label, and never rely on RepQuest for allergies or intolerances. If you are under 18, talk to a parent or doctor before changing how you eat. This does not limit our own responsibilities, set out in “Our liability to you”.
+RepQuest’s calorie, protein, carbohydrate, fat and water targets, its food database and how food changes your hero’s growth are estimates from fixed formulas and published data, not dietary, nutrition or medical advice. Food data can be wrong: check the label, and never rely on RepQuest for allergies or intolerances. If you are under 18, talk to a parent or doctor before changing how you eat. This does not limit our own responsibilities, set out in “Our liability to you”.
 
 Check with a doctor before you start a new exercise programme, especially if you have a health condition or an injury, or are pregnant. Stop and get help if you feel pain, dizziness, faintness or shortness of breath. Exercise carries risks: you choose your exercises, weights and pace, and you are responsible for your own safety, your equipment and your surroundings. This does not limit our own responsibilities, set out in “Our liability to you”.
 
